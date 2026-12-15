@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "zaktualizowano": "2026-11-20",
+  "zaktualizowano": "2026-12-15",
   "podroze": [
     {
       "slug": "budapeszt-2026",
@@ -89,12 +89,26 @@
       "koniec": "2027-01-27",
       "archiwalna": true,
       "cover": "https://github.com/tomaszklin/on-the-road/releases/download/praga-2027/cover.jpg?v=1794740480"
+    },
+    {
+      "slug": "torun-2026",
+      "tytul": "Toruń — Sylwester 2026",
+      "miasto": "Toruń",
+      "podtytul": "30 grudnia 2026 – 1 stycznia 2027 · 2 dorosłych + 13-latka",
+      "wersja": 1797369689,
+      "data": "2026-12-15",
+      "rozmiar": 734533,
+      "url": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/torun-2026.zip",
+      "pliki_url": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/files.json",
+      "poczatek": "2026-12-30",
+      "koniec": "2027-01-01",
+      "cover": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/cover.jpg?v=1797369689"
     }
   ],
   "apka": {
     "kod": 38,
     "nazwa": "0.1.37",
-    "data": "2026-11-20",
+    "data": "2026-12-15",
     "url": "https://github.com/tomaszklin/on-the-road/releases/download/app-v0.1.37/on-the-road-0.1.37.apk"
   }
 }
