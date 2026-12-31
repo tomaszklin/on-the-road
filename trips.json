@@ -51,14 +51,14 @@
       "tytul": "Gruzja 2027",
       "miasto": "Gruzja",
       "podtytul": "4–15 sierpnia 2027 · Swanetia i Morze Czarne · dwie rodziny, 9 osób",
-      "wersja": 1794740345,
-      "data": "2026-11-15",
-      "rozmiar": 3351042,
+      "wersja": 1798717747,
+      "data": "2026-12-31",
+      "rozmiar": 3352607,
       "url": "https://github.com/tomaszklin/on-the-road/releases/download/gruzja-2027/gruzja-2027.zip",
       "pliki_url": "https://github.com/tomaszklin/on-the-road/releases/download/gruzja-2027/files.json",
       "poczatek": "2027-08-04",
       "koniec": "2027-08-15",
-      "cover": "https://github.com/tomaszklin/on-the-road/releases/download/gruzja-2027/cover.jpg?v=1794740345"
+      "cover": "https://github.com/tomaszklin/on-the-road/releases/download/gruzja-2027/cover.jpg?v=1798717747"
     },
     {
       "slug": "paryz-2026",
@@ -95,14 +95,14 @@
       "tytul": "Toruń — Sylwester 2026",
       "miasto": "Toruń",
       "podtytul": "30 grudnia 2026 – 1 stycznia 2027 · 2 dorosłych + 13-latka",
-      "wersja": 1798714295,
+      "wersja": 1798717734,
       "data": "2026-12-31",
-      "rozmiar": 14065796,
+      "rozmiar": 14067157,
       "url": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/torun-2026.zip",
       "pliki_url": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/files.json",
       "poczatek": "2026-12-30",
       "koniec": "2027-01-01",
-      "cover": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/cover.jpg?v=1798714295"
+      "cover": "https://github.com/tomaszklin/on-the-road/releases/download/torun-2026/cover.jpg?v=1798717734"
     }
   ],
   "apka": {
